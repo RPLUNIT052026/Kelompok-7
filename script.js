@@ -118,11 +118,10 @@ function renderMenu() {
   $('#popWrap').hidden = !!q || cat != 'Semua';
   renderShowcase();
   $('#allT').textContent = q || cat != 'Semua' ? `Hasil (${list.length})` : 'Semua menu';
-  $('#all').innerHTML = list.length
-    animateCards();
-    ? list.map(card).join('')
-    : '<p class="empty">Belum ada dessert yang cocok. Coba kata kunci atau kategori lain.</p>';
-}
+ $('#all').innerHTML = list.length
+  ? list.map(card).join('')
+  : '<p class="empty">Belum ada dessert yang cocok. Coba kata kunci atau kategori lain.</p>';
+animateCards();
 
 $('#q').oninput = renderMenu;
 
