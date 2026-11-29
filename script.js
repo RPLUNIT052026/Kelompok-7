@@ -122,6 +122,7 @@ function renderMenu() {
   ? list.map(card).join('')
   : '<p class="empty">Belum ada dessert yang cocok. Coba kata kunci atau kategori lain.</p>';
 animateCards();
+}
 
 $('#q').oninput = renderMenu;
 
