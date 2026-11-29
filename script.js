@@ -492,5 +492,55 @@ function renderShowcase() {
   play();
   io.observe(box);
 }
+/* ===== Animasi kartu menu ===== */
+const cardIO = new IntersectionObserver(es => {
+  es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target;
+    cardIO.unobserve(el);
+    el.style.opacity = '';
+    el.animate([
+      { opacity: 0, transform: 'translateY(50px) scale(.85) rotate(-3deg)' },
+      { opacity: 1, transform: 'translateY(-8px) scale(1.03) rotate(1deg)', offset: .65 },
+      { opacity: 1, transform: 'none' }
+    ], {
+      duration: 800,
+      delay: (+el.dataset.d || 0) * 110,
+      easing: 'cubic-bezier(.2,.7,.2,1)',
+      fill: 'backwards'
+    });
+  });
+}, { threshold: .12 });
+
+function animateCards() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.querySelectorAll('#pop .card, #all .card').forEach((el, k) => {
+    el.dataset.d = k % 4;           // muncul bergantian per baris
+    el.style.opacity = 0;
+    cardIO.observe(el);
+  });
+}
+
+/* Kartu miring mengikuti kursor + kilau */
+document.addEventListener('pointermove', e => {
+  if (e.pointerType != 'mouse') return;
+  const c = e.target.closest && e.target.closest('.card');
+  if (!c) return;
+  const r = c.getBoundingClientRect();
+  const x = (e.clientX - r.left) / r.width;
+  const y = (e.clientY - r.top) / r.height;
+  c.style.setProperty('--ry', ((x - .5) * 14).toFixed(1) + 'deg');
+  c.style.setProperty('--rx', ((.5 - y) * 14).toFixed(1) + 'deg');
+  c.style.setProperty('--mx', (x * 100).toFixed(0) + '%');
+  c.style.setProperty('--my', (y * 100).toFixed(0) + '%');
+});
+document.addEventListener('pointerout', e => {
+  const c = e.target.closest && e.target.closest('.card');
+  if (c && !c.contains(e.relatedTarget)) {
+    c.style.removeProperty('--rx');
+    c.style.removeProperty('--ry');
+  }
+});
+
 upd();
 renderMenu();
