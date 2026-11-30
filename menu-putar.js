@@ -63,6 +63,18 @@
       if (kartu) kartu.click();
     };
     tampil(0);
+
+    // Berganti sendiri tiap 3,5 detik; berhenti saat kursor di atas kotak
+    var JEDA = 3500, jam;
+    function henti() { clearInterval(jam); }
+    function jalan() {
+      henti();
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      jam = setInterval(function () { tampil((aktif + 1) % data.length); }, JEDA);
+    }
+    kotak.addEventListener('mouseenter', henti);
+    kotak.addEventListener('mouseleave', jalan);
+    jalan();
     return true;
   }
 
