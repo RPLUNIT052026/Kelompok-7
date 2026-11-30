@@ -193,7 +193,7 @@ label.f{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
   background:
     radial-gradient(circle at 25% 45%,#ffe08a 0,rgba(255,224,138,.95) 2px,transparent 6px),
     radial-gradient(circle at 45% 35%,#fff 0,rgba(255,255,255,.95) 3px,transparent 7px),
-    radial-gradient(circle at 65% 80%,#fff 0,rgba(255,255,255,.95) 2px,transparent 6px),
+    radial-gradient(circle at 65% 80%,#fff 0,rgba(255,255,255,.95) 2px,transparent 6px);
   }
 /* ===== Rapikan hero ===== */
 .btn{text-decoration:none}
@@ -264,6 +264,7 @@ label.f{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
 }
 /* ===== Ganti gambar hero saja ===== */
 .duo .a{
+  content:url("image/hero-croissant.jpg");
   top:-40px;bottom:auto;left:auto;margin:0;
   right:calc((min(1120px,92vw) - 100vw) / 2);
   width:68vw;height:calc(100% + 80px);
@@ -280,4 +281,3 @@ label.f{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
     -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 35%);
     mask-image:linear-gradient(to bottom,transparent 0,#000 35%)}
 }
-});
