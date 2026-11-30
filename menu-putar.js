@@ -11,7 +11,7 @@
   .putar .kecil button[aria-pressed=true]{border-color:#f5d5b8;transform:scale(1.1)}
   .putar img{width:100%;height:100%;object-fit:cover;display:block}
   .putar .piring{width:min(400px,100%);aspect-ratio:1;justify-self:center;border-radius:50%;overflow:hidden;border:12px solid #fff3e6;box-shadow:0 24px 50px rgba(20,0,2,.45)}
-  .putar .piring.masuk{animation:masuk .8s cubic-bezier(.2,.7,.2,1)}
+  .putar .piring.masuk{animation:masuk .5s cubic-bezier(.2,.7,.2,1)}
   .putar .teks.masuk{animation:muncul .6s ease}
   @keyframes masuk{from{opacity:0;transform:translate(60px,-80px) rotate(-120deg) scale(.7)}}
   @keyframes muncul{from{opacity:0;transform:translateY(14px)}}
@@ -64,8 +64,8 @@
     };
     tampil(0);
 
-    // Berganti sendiri tiap 3,5 detik; berhenti saat kursor di atas kotak
-    var JEDA = 3500, jam;
+    // Berganti sendiri tiap 2 detik; berhenti saat kursor di atas kotak
+    var JEDA = 2000, jam;
     function henti() { clearInterval(jam); }
     function jalan() {
       henti();
