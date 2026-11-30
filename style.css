@@ -217,4 +217,28 @@ label.f{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
   .duo{height:380px}
   .badge{left:50%;right:auto;width:88px;height:88px}
 }
+/* ===== Foto hero jadi gradasi ===== */
+.duo{height:520px}
+.duo img{border-radius:0;box-shadow:none;object-fit:cover}
+
+/* red velvet: memudar di kiri dan atas */
+.duo .a{left:0;bottom:0;width:64%;height:100%;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 38%),linear-gradient(to bottom,transparent 0,#000 30%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent 0,#000 38%),linear-gradient(to bottom,transparent 0,#000 30%);
+  mask-composite:intersect}
+
+/* lava cake: memudar di kiri dan bawah */
+.duo .b{right:0;top:0;width:56%;height:72%;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 42%),linear-gradient(to top,transparent 0,#000 34%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent 0,#000 42%),linear-gradient(to top,transparent 0,#000 34%);
+  mask-composite:intersect}
+
+.badge{left:auto;right:6%;bottom:4%;transform:none;width:96px;height:96px}
+
+@media(max-width:860px){
+  .duo{height:400px}
+  .badge{right:4%;width:80px;height:80px}
+}
 });
