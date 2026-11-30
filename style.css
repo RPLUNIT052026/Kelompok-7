@@ -139,5 +139,60 @@ label.f{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
 .card:hover .pic img{animation:wobble .6s ease}
 
 #menu h2::after{content:"🍰";display:inline-block;margin-left:12px;animation:bob 2.2s ease-in-out infinite}
+/* kilau blink-blink saat menu dibuka */
+@keyframes blink{0%,100%{opacity:0;transform:scale(.7)}50%{opacity:1;transform:scale(1.15)}}
+
+.hero-pic{position:relative}
+
+#dProd[open]::before,#dProd[open]::after,
+#dProd[open] .hero-pic::before,#dProd[open] .hero-pic::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:5;border-radius:inherit;
+  animation:blink 1.1s ease-in-out infinite;
+}
+
+/* lapisan 1 */
+#dProd[open]::before{
+  background:
+    radial-gradient(circle at 10% 14%,#fff 0,rgba(255,255,255,.9) 2px,transparent 6px),
+    radial-gradient(circle at 28% 8%,#ffe08a 0,rgba(255,224,138,.9) 2px,transparent 6px),
+    radial-gradient(circle at 46% 20%,#fff 0,rgba(255,255,255,.9) 3px,transparent 7px),
+    radial-gradient(circle at 70% 10%,#f5d5b8 0,rgba(245,213,184,.9) 2px,transparent 6px),
+    radial-gradient(circle at 90% 22%,#fff 0,rgba(255,255,255,.9) 2px,transparent 6px),
+    radial-gradient(circle at 18% 52%,#ffe08a 0,rgba(255,224,138,.9) 3px,transparent 7px),
+    radial-gradient(circle at 84% 56%,#fff 0,rgba(255,255,255,.9) 2px,transparent 6px),
+    radial-gradient(circle at 8% 86%,#f5d5b8 0,rgba(245,213,184,.9) 2px,transparent 6px),
+    radial-gradient(circle at 60% 92%,#fff 0,rgba(255,255,255,.9) 3px,transparent 7px);
+}
+/* lapisan 2 */
+#dProd[open]::after{
+  animation-delay:.55s;
+  background:
+    radial-gradient(circle at 20% 28%,#fff 0,rgba(255,255,255,.9) 3px,transparent 7px),
+    radial-gradient(circle at 38% 6%,#f5d5b8 0,rgba(245,213,184,.9) 2px,transparent 6px),
+    radial-gradient(circle at 58% 30%,#ffe08a 0,rgba(255,224,138,.9) 2px,transparent 6px),
+    radial-gradient(circle at 78% 18%,#fff 0,rgba(255,255,255,.9) 3px,transparent 7px),
+    radial-gradient(circle at 94% 8%,#ffe08a 0,rgba(255,224,138,.9) 2px,transparent 6px),
+    radial-gradient(circle at 6% 66%,#fff 0,rgba(255,255,255,.9) 2px,transparent 6px),
+    radial-gradient(circle at 92% 78%,#f5d5b8 0,rgba(245,213,184,.9) 3px,transparent 7px),
+    radial-gradient(circle at 34% 94%,#ffe08a 0,rgba(255,224,138,.9) 2px,transparent 6px),
+    radial-gradient(circle at 76% 88%,#fff 0,rgba(255,255,255,.9) 2px,transparent 6px);
+}
+/* lapisan 3 (di atas foto) */
+#dProd[open] .hero-pic::before{
+  animation-duration:.8s;animation-delay:.2s;
+  background:
+    radial-gradient(circle at 15% 25%,#fff 0,rgba(255,255,255,.95) 2px,transparent 6px),
+    radial-gradient(circle at 35% 70%,#ffe08a 0,rgba(255,224,138,.95) 3px,transparent 7px),
+    radial-gradient(circle at 55% 15%,#fff 0,rgba(255,255,255,.95) 2px,transparent 6px),
+    radial-gradient(circle at 75% 60%,#f5d5b8 0,rgba(245,213,184,.95) 3px,transparent 7px),
+    radial-gradient(circle at 88% 30%,#fff 0,rgba(255,255,255,.95) 2px,transparent 6px);
+}
+/* lapisan 4 (di atas foto) */
+#dProd[open] .hero-pic::after{
+  animation-duration:.9s;animation-delay:.7s;
+  background:
+    radial-gradient(circle at 25% 45%,#ffe08a 0,rgba(255,224,138,.95) 2px,transparent 6px),
+    radial-gradient(circle at 45% 35%,#fff 0,rgba(255,255,255,.95) 3px,transparent 7px),
+    radial-gradient(circle at 65% 80%,#fff 0,rgba(255,255,255,.95) 2px,transparent 6px),
   }
 });
