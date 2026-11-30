@@ -195,4 +195,26 @@ label.f{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
     radial-gradient(circle at 45% 35%,#fff 0,rgba(255,255,255,.95) 3px,transparent 7px),
     radial-gradient(circle at 65% 80%,#fff 0,rgba(255,255,255,.95) 2px,transparent 6px),
   }
+/* ===== Rapikan hero ===== */
+.btn{text-decoration:none}
+
+.hero{padding:40px 0}
+.hero .wrap{align-items:center;gap:56px}
+.hero-l{padding-bottom:0}
+.hero h1{width:min(400px,100%);margin:0 0 10px}
+.tag{margin:0 0 16px;font-size:clamp(18px,2vw,22px)}
+.hero p.d{margin:0 0 28px}
+
+.duo{height:500px}
+.duo .a{left:0;bottom:0;width:50%;height:88%}
+.duo .b{right:0;top:0;width:44%;height:62%}
+
+.badge{left:50%;right:auto;bottom:6%;transform:translateX(-50%);width:104px;height:104px}
+
+@media(max-width:860px){
+  .hero{padding:32px 0 0}
+  .hero h1{width:min(320px,80%)}
+  .duo{height:380px}
+  .badge{left:50%;right:auto;width:88px;height:88px}
+}
 });
