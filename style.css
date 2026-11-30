@@ -281,3 +281,7 @@ label.f{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
     -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 35%);
     mask-image:linear-gradient(to bottom,transparent 0,#000 35%)}
 }
+/* ===== Naikkan tulisan hero ===== */
+@media(min-width:861px){
+  .hero-l{transform:translateY(-30px)}
+}
