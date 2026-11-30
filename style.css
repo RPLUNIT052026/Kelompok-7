@@ -122,51 +122,22 @@ label.f{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
 .track li.o:before{background:var(--cream);box-shadow:0 0 0 2px var(--rose) inset}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 /* ===== Animasi kartu menu ===== */
-const cardIO = new IntersectionObserver(es => {
-  es.forEach(e => {
-    if (!e.isIntersecting) return;
-    const el = e.target;
-    cardIO.unobserve(el);
-    el.style.opacity = '';
-    el.animate([
-      { opacity: 0, transform: 'translateY(50px) scale(.85) rotate(-3deg)' },
-      { opacity: 1, transform: 'translateY(-8px) scale(1.03) rotate(1deg)', offset: .65 },
-      { opacity: 1, transform: 'none' }
-    ], {
-      duration: 800,
-      delay: (+el.dataset.d || 0) * 110,
-      easing: 'cubic-bezier(.2,.7,.2,1)',
-      fill: 'backwards'
-    });
-  });
-}, { threshold: .12 });
-
-function animateCards() {
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  document.querySelectorAll('#pop .card, #all .card').forEach((el, k) => {
-    el.dataset.d = k % 4;           // muncul bergantian per baris
-    el.style.opacity = 0;
-    cardIO.observe(el);
-  });
+/* animasi menu: kartu muncul memantul seperti kue */
+@keyframes pop{
+  0%{opacity:0;transform:translateY(40px) scale(.8) rotate(-3deg)}
+  60%{opacity:1;transform:translateY(-8px) scale(1.04) rotate(1deg)}
+  100%{opacity:1;transform:none}
 }
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-8px) rotate(6deg)}}
+@keyframes wobble{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(1.08) rotate(-2deg)}60%{transform:scale(1.05) rotate(2deg)}}
 
-/* Kartu miring mengikuti kursor + kilau */
-document.addEventListener('pointermove', e => {
-  if (e.pointerType != 'mouse') return;
-  const c = e.target.closest && e.target.closest('.card');
-  if (!c) return;
-  const r = c.getBoundingClientRect();
-  const x = (e.clientX - r.left) / r.width;
-  const y = (e.clientY - r.top) / r.height;
-  c.style.setProperty('--ry', ((x - .5) * 14).toFixed(1) + 'deg');
-  c.style.setProperty('--rx', ((.5 - y) * 14).toFixed(1) + 'deg');
-  c.style.setProperty('--mx', (x * 100).toFixed(0) + '%');
-  c.style.setProperty('--my', (y * 100).toFixed(0) + '%');
-});
-document.addEventListener('pointerout', e => {
-  const c = e.target.closest && e.target.closest('.card');
-  if (c && !c.contains(e.relatedTarget)) {
-    c.style.removeProperty('--rx');
-    c.style.removeProperty('--ry');
+.grid .card{animation:pop .7s cubic-bezier(.2,.7,.2,1) backwards}
+.grid .card:nth-child(4n+2){animation-delay:.1s}
+.grid .card:nth-child(4n+3){animation-delay:.2s}
+.grid .card:nth-child(4n+4){animation-delay:.3s}
+
+.card:hover .pic img{animation:wobble .6s ease}
+
+#menu h2::after{content:"🍰";display:inline-block;margin-left:12px;animation:bob 2.2s ease-in-out infinite}
   }
 });
