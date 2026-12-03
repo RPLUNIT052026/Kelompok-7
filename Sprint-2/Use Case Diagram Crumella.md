@@ -33,7 +33,7 @@ Diagram ini menggambarkan seluruh fitur yang dapat dilakukan Pelanggan, Admin, d
 
 ### Diagram
 
-![Use Case Diagram Crumella](Use_Case_Crumella.png)
+<img width="2262" height="1820" alt="Use Case Diagram Crumella" src="https://github.com/user-attachments/assets/d4c4aeaa-3fb8-4ca9-9c6f-0698fa7e44f0" />
 
 ```mermaid
 flowchart LR
