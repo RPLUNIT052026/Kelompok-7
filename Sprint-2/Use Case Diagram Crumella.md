@@ -35,46 +35,7 @@ Diagram ini menggambarkan seluruh fitur yang dapat dilakukan Pelanggan, Admin, d
 
 <img width="2262" height="1820" alt="Use Case Diagram Crumella" src="https://github.com/user-attachments/assets/d4c4aeaa-3fb8-4ca9-9c6f-0698fa7e44f0" />
 
-```mermaid
-flowchart LR
-    Pelanggan(["👤 Pelanggan"])
-    Admin(["🛠️ Admin"])
-    PG(["💳 Payment Gateway"])
 
-    subgraph Sistem["Sistem Website Crumella"]
-        direction TB
-        UC01(["01 Registrasi / Sign Up"])
-        UC02(["02 Login"])
-        UC03(["03 Lihat Beranda (Home)"])
-        UC04(["04 Cari Produk (Search Menu)"])
-        UC05(["05 Lihat Detail Produk"])
-        UC06(["06 Kelola Keranjang"])
-        UC07(["07 Checkout Pesanan"])
-        UC08(["08 Lihat Status Pesanan"])
-        UC09(["09 Kelola Profil"])
-        UC10(["10 Kelola Data Produk"])
-        UC11(["11 Lihat Daftar Pesanan"])
-        UC12(["12 Ubah Status Pesanan"])
-        UC13(["13 Pilih Metode Pembayaran"])
-    end
-
-    Pelanggan --- UC01
-    Pelanggan --- UC02
-    Pelanggan --- UC03
-    Pelanggan --- UC04
-    Pelanggan --- UC05
-    Pelanggan --- UC06
-    Pelanggan --- UC07
-    Pelanggan --- UC08
-    Pelanggan --- UC09
-    Admin --- UC10
-    Admin --- UC11
-    Admin --- UC12
-    PG --- UC13
-
-    UC07 -. include .-> UC02
-    UC07 -. include .-> UC13
-```
 
 ### Cara Membaca Diagram
 
