@@ -50,10 +50,8 @@ Diagram ini menggambarkan seluruh fitur yang dapat dilakukan Pelanggan, Admin, d
 
 Alur utama pengguna dari awal membuka website sampai pembayaran:
 
-```mermaid
-flowchart LR
-    A([Buka Website]) --> B[Login] --> C[Cari Produk] --> D[Detail Produk] --> E[Checkout] --> F([Payment])
-```
+<img width="1132" height="97" alt="Screenshot 2026-12-04 064850" src="https://github.com/user-attachments/assets/e18f597c-fa80-4982-82df-d97793b3cbfb" />
+
 
 ## 6. Daftar Use Case
 
