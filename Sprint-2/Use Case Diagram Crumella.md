@@ -79,15 +79,8 @@ Use Case Registrasi / Sign Up menggambarkan fitur ketika calon pelanggan membuat
 
 ### Diagram
 
-```mermaid
-flowchart LR
-    Pelanggan(["👤 Pelanggan"])
-    subgraph Sistem["Sistem Website Crumella"]
-        direction TB
-        U(["Registrasi / Sign Up"])
-    end
-    Pelanggan --- U
-```
+<img width="941" height="383" alt="Screenshot 2026-12-04 070126" src="https://github.com/user-attachments/assets/2fe9793c-8486-4400-8826-bd8cbb5d8643" />
+
 
 ### Deskripsi Use Case
 
@@ -122,15 +115,8 @@ Use Case Login menggambarkan fitur ketika Pelanggan memasukkan email dan kata sa
 
 ### Diagram
 
-```mermaid
-flowchart LR
-    Pelanggan(["👤 Pelanggan"])
-    subgraph Sistem["Sistem Website Crumella"]
-        direction TB
-        U(["Login"])
-    end
-    Pelanggan --- U
-```
+<img width="953" height="387" alt="Screenshot 2026-12-04 070148" src="https://github.com/user-attachments/assets/bd276c4e-5899-4870-b832-07c7139cb744" />
+
 
 ### Deskripsi Use Case
 
@@ -161,15 +147,8 @@ Use Case Lihat Beranda (Home) menggambarkan fitur ketika Pelanggan membuka halam
 
 ### Diagram
 
-```mermaid
-flowchart LR
-    Pelanggan(["👤 Pelanggan"])
-    subgraph Sistem["Sistem Website Crumella"]
-        direction TB
-        U(["Lihat Beranda (Home)"])
-    end
-    Pelanggan --- U
-```
+<img width="942" height="386" alt="Screenshot 2026-12-04 070215" src="https://github.com/user-attachments/assets/a23774f7-9ee7-4141-9289-fa2485e80489" />
+
 
 ### Deskripsi Use Case
 
@@ -194,15 +173,8 @@ Use Case Cari Produk (Search Menu) menggambarkan fitur ketika Pelanggan mencari 
 
 ### Diagram
 
-```mermaid
-flowchart LR
-    Pelanggan(["👤 Pelanggan"])
-    subgraph Sistem["Sistem Website Crumella"]
-        direction TB
-        U(["Cari Produk (Search Menu)"])
-    end
-    Pelanggan --- U
-```
+<img width="943" height="385" alt="Screenshot 2026-12-04 070237" src="https://github.com/user-attachments/assets/f221f1a0-729f-4437-a912-8e8dbea4159a" />
+
 
 ### Deskripsi Use Case
 
@@ -231,15 +203,8 @@ Use Case Lihat Detail Produk menggambarkan fitur ketika Pelanggan memilih satu p
 
 ### Diagram
 
-```mermaid
-flowchart LR
-    Pelanggan(["👤 Pelanggan"])
-    subgraph Sistem["Sistem Website Crumella"]
-        direction TB
-        U(["Lihat Detail Produk"])
-    end
-    Pelanggan --- U
-```
+<img width="940" height="382" alt="Screenshot 2026-12-04 070203" src="https://github.com/user-attachments/assets/2d0e5611-a75c-40b8-8733-4e7a72f9b1c9" />
+
 
 ### Deskripsi Use Case
 
@@ -268,15 +233,8 @@ Use Case Kelola Keranjang menggambarkan fitur ketika Pelanggan mengatur produk y
 
 ### Diagram
 
-```mermaid
-flowchart LR
-    Pelanggan(["👤 Pelanggan"])
-    subgraph Sistem["Sistem Website Crumella"]
-        direction TB
-        U(["Kelola Keranjang"])
-    end
-    Pelanggan --- U
-```
+<img width="938" height="383" alt="Screenshot 2026-12-04 070227" src="https://github.com/user-attachments/assets/2ebcd0b0-86fa-4b50-901f-69cd293a25bc" />
+
 
 ### Deskripsi Use Case
 
