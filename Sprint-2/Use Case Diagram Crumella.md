@@ -269,21 +269,8 @@ Use Case Checkout Pesanan menggambarkan fitur ketika Pelanggan melanjutkan isi k
 
 ### Diagram
 
-```mermaid
-flowchart LR
-    Pelanggan(["👤 Pelanggan"])
-    PaymentGateway(["💳 Payment Gateway"])
-    subgraph Sistem["Sistem Website Crumella"]
-        direction TB
-        CO(["Checkout Pesanan"])
-        LG(["Login"])
-        PM(["Pilih Metode Pembayaran"])
-    end
-    Pelanggan --- CO
-    PaymentGateway --- PM
-    CO -. include .-> LG
-    CO -. include .-> PM
-```
+<img width="2200" height="1080" alt="use_case_pelanggan_checkout_pesanan" src="https://github.com/user-attachments/assets/2f328263-3546-4039-87fe-b4bfb243c899" />
+
 
 ### Deskripsi Use Case
 
@@ -317,15 +304,8 @@ Use Case Lihat Status Pesanan menggambarkan fitur ketika Pelanggan memantau perk
 
 ### Diagram
 
-```mermaid
-flowchart LR
-    Pelanggan(["👤 Pelanggan"])
-    subgraph Sistem["Sistem Website Crumella"]
-        direction TB
-        U(["Lihat Status Pesanan"])
-    end
-    Pelanggan --- U
-```
+<img width="1560" height="660" alt="use_case_pelanggan_lihat_status_pesanan" src="https://github.com/user-attachments/assets/d7c2557a-a9c4-4c85-9a69-8b3d3d90da41" />
+
 
 ### Deskripsi Use Case
 
@@ -353,15 +333,8 @@ Use Case Kelola Profil menggambarkan fitur ketika Pelanggan melihat dan memperba
 
 ### Diagram
 
-```mermaid
-flowchart LR
-    Pelanggan(["👤 Pelanggan"])
-    subgraph Sistem["Sistem Website Crumella"]
-        direction TB
-        U(["Kelola Profil"])
-    end
-    Pelanggan --- U
-```
+<img width="1560" height="660" alt="use_case_pelanggan_kelola_profil" src="https://github.com/user-attachments/assets/e0cbafa6-d33a-4278-9b61-0dd17dd12a44" />
+
 
 ### Deskripsi Use Case
 
@@ -396,15 +369,8 @@ Use Case Kelola Data Produk menggambarkan fitur ketika Admin mengelola katalog p
 
 ### Diagram
 
-```mermaid
-flowchart LR
-    Admin(["🛠️ Admin"])
-    subgraph Sistem["Sistem Website Crumella"]
-        direction TB
-        U(["Kelola Data Produk (Dessert, Cake, Brownies, Minuman)"])
-    end
-    Admin --- U
-```
+<img width="1560" height="720" alt="use_case_admin_kelola_data_produk" src="https://github.com/user-attachments/assets/83424902-053d-4fb2-b1c6-d8595c56aa7a" />
+
 
 ### Deskripsi Use Case
 
@@ -438,15 +404,8 @@ Use Case Lihat Daftar Pesanan menggambarkan fitur ketika Admin melihat seluruh p
 
 ### Diagram
 
-```mermaid
-flowchart LR
-    Admin(["🛠️ Admin"])
-    subgraph Sistem["Sistem Website Crumella"]
-        direction TB
-        U(["Lihat Daftar Pesanan"])
-    end
-    Admin --- U
-```
+<img width="1560" height="660" alt="use_case_admin_lihat_daftar_pesanan" src="https://github.com/user-attachments/assets/34d7677f-cf44-456f-919b-5f49021e832f" />
+
 
 ### Deskripsi Use Case
 
@@ -474,15 +433,8 @@ Use Case Ubah Status Pesanan menggambarkan fitur ketika Admin memperbarui status
 
 ### Diagram
 
-```mermaid
-flowchart LR
-    Admin(["🛠️ Admin"])
-    subgraph Sistem["Sistem Website Crumella"]
-        direction TB
-        U(["Ubah Status Pesanan"])
-    end
-    Admin --- U
-```
+<img width="1560" height="660" alt="use_case_admin_ubah_status_pesanan" src="https://github.com/user-attachments/assets/df33bc3e-ea79-4ebc-a4ac-86a1077a5179" />
+
 
 ### Deskripsi Use Case
 
@@ -516,19 +468,8 @@ Use Case Pilih Metode Pembayaran menggambarkan fitur ketika Pelanggan memilih ca
 
 ### Diagram
 
-```mermaid
-flowchart LR
-    Pelanggan(["👤 Pelanggan"])
-    PaymentGateway(["💳 Payment Gateway"])
-    subgraph Sistem["Sistem Website Crumella"]
-        direction TB
-        CO(["Checkout Pesanan"])
-        PM(["Pilih Metode Pembayaran"])
-    end
-    Pelanggan --- CO
-    PaymentGateway --- PM
-    CO -. include .-> PM
-```
+<img width="2000" height="1040" alt="use_case_checkout_pilih_metode_pembayaran" src="https://github.com/user-attachments/assets/c8ebae34-8115-485c-a5dc-a6235542226d" />
+
 
 ### Deskripsi Use Case
 
