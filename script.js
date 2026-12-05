@@ -166,7 +166,7 @@ function openProd(id) {
       <b>Pilih ukuran</b>
       <div class="opts">
         <button class="opt" aria-pressed="${size=='Reguler'}" data-s="Reguler">Reguler<small>${fmt(i.p)}</small></button>
-        <button class="opt" aria-pressed="${size=='Large'}" data-s="Large">Large<small>+ ${fmt(LARGE)}</small></button>
+        <button class="opt" aria-pressed="${size=='Large'}" data-s="Large">Large<small>${fmt(i.p+LARGE)}</small></button>
       </div>
       <div class="row2">
         <div class="qty">
