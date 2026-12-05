@@ -165,8 +165,8 @@ function openProd(id) {
       <p style="margin:10px 0 16px;color:var(--mute)">${i.d}</p>
       <b>Pilih ukuran</b>
       <div class="opts">
-        <button class="opt" aria-pressed="${size=='Reguler'}" data-s="Reguler">Reguler<small>${fmt(i.p)}</small></button>
-        <button class="opt" aria-pressed="${size=='Large'}" data-s="Large">Large<small>${fmt(i.p+LARGE)}</small></button>
+        <button class="opt" aria-pressed="${size=='Reguler'}" data-s="Reguler">${i.img?`<img src="${i.img}" alt="" style="display:block;margin:0 auto 6px;width:56px;height:56px;object-fit:cover;border-radius:12px">`:''}Reguler<small>${fmt(i.p)}</small></button>
+        <button class="opt" aria-pressed="${size=='Large'}" data-s="Large">${i.img?`<img src="${i.img}" alt="" style="display:block;margin:0 auto 6px;width:84px;height:84px;object-fit:cover;border-radius:12px">`:''}Large<small>${fmt(i.p+LARGE)}</small></button>
       </div>
       <div class="row2">
         <div class="qty">
