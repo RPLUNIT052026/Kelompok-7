@@ -18,7 +18,7 @@ const IMG = {
 
 const $ = s => document.querySelector(s);
 const fmt = n => 'Rp ' + n.toLocaleString('id-ID');
-const DELIV = 15000, LARGE = 5000;
+const DELIV = 15000;
 
 const vis = i => `<img src="${i.img}" alt="${i.n}" loading="lazy">`;
 
@@ -75,7 +75,7 @@ const toast = m => {
 
 const price = l => {
   const i = ITEMS.find(x => x.id == l.id);
-  return (i.p + (l.size == 'Large' ? LARGE : 0)) * l.qty;
+  return i.p * l.qty;
 };
 
 const sub = () => cart.reduce((s,l) => s + price(l),0);
@@ -91,7 +91,7 @@ $('.belt div').innerHTML = [
 
 $('#steps').innerHTML = [
   ['Pilih dessert','Temukan kue, pastry, dan camilan manis yang dibuat segar setiap hari.'],
-  ['Atur pesanan','Pilih ukuran dan jumlah, lalu masukkan ke keranjang.'],
+  ['Atur pesanan','Pilih jumlah, lalu masukkan ke keranjang.'],
   ['Checkout','Isi alamat, pilih pembayaran, lalu konfirmasi.'],
   ['Pantau pesanan','Ikuti pesananmu dari dapur sampai ke depan pintu.']
 ].map((t,k) => `<div class="step"><b>${k+1}</b><h3>${t[0]}</h3><p>${t[1]}</p></div>`).join('');
@@ -148,7 +148,7 @@ document.addEventListener('click',e => {
 /* Detail produk */
 function openProd(id) {
   const i = ITEMS.find(x => x.id == id);
-  let size = 'Reguler', qty = 1;
+  let qty = 1;
   const d = $('#dProd');
 
   const draw = () => {
@@ -157,41 +157,32 @@ function openProd(id) {
       <div class="row2">
         <div>
           <h3 style="font:700 24px var(--sans)">${i.n}</h3>
-          <div style="font-size:22px;margin:2px 0">${fmt(i.p+(size=='Large'?LARGE:0))}</div>
+          <div style="font-size:22px;margin:2px 0">${fmt(i.p)}</div>
         </div>
         <button class="x" aria-label="Tutup">×</button>
       </div>
       <p style="margin:6px 0"><span style="color:#f0a500">★</span> <b>${i.r}</b> (${i.v} Review)</p>
       <p style="margin:10px 0 16px;color:var(--mute)">${i.d}</p>
-      <b>Pilih ukuran</b>
-      <div class="opts">
-        <button class="opt" aria-pressed="${size=='Reguler'}" data-s="Reguler">${i.img?`<img src="${i.img}" alt="" style="display:block;margin:0 auto 6px;width:56px;height:56px;object-fit:cover;border-radius:12px">`:''}Reguler<small>${fmt(i.p)}</small></button>
-        <button class="opt" aria-pressed="${size=='Large'}" data-s="Large">${i.img?`<img src="${i.img}" alt="" style="display:block;margin:0 auto 6px;width:84px;height:84px;object-fit:cover;border-radius:12px">`:''}Large<small>${fmt(i.p+LARGE)}</small></button>
-      </div>
       <div class="row2">
         <div class="qty">
           <button data-q="-1" aria-label="Kurangi">−</button>
           <span>${qty}</span>
           <button data-q="1" aria-label="Tambah">+</button>
         </div>
-        <button class="btn" id="add">Tambah ke keranjang · ${fmt((i.p+(size=='Large'?LARGE:0))*qty)}</button>
+        <button class="btn" id="add">Tambah ke keranjang · ${fmt(i.p*qty)}</button>
       </div>
     </div>`;
   };
 
   d.onclick = e => {
-    const s = e.target.closest('[data-s]');
     const q = e.target.closest('[data-q]');
 
-    if (s) {
-      size = s.dataset.s;
-      draw();
-    } else if (q) {
+    if (q) {
       qty = Math.max(1,Math.min(20,qty + +q.dataset.q));
       draw();
     } else if (e.target.closest('#add')) {
-      const f = cart.find(l => l.id == id && l.size == size);
-      f ? f.qty += qty : cart.push({id,size,qty});
+      const f = cart.find(l => l.id == id);
+      f ? f.qty += qty : cart.push({id,qty});
       save();
       upd();
       d.close();
@@ -222,7 +213,7 @@ function openCart() {
           <div class="t">${vis(i)}</div>
           <div class="n">
             <b>${i.n}</b>
-            <small>${l.size} · ${fmt(price(l)/l.qty)}</small>
+            <small>${fmt(price(l)/l.qty)}</small>
             <div class="qty" style="margin-top:6px">
               <button data-k="${k}" data-q="-1" aria-label="Kurangi">−</button>
               <span>${l.qty}</span>
@@ -294,7 +285,7 @@ function openOut() {
     <b>Ringkasan pesanan</b>
     <div class="tot" style="border:0;margin-top:6px">
       ${cart.map(l => `<div>
-        <span>${l.qty}× ${ITEMS.find(x => x.id == l.id).n} (${l.size})</span>
+        <span>${l.qty}× ${ITEMS.find(x => x.id == l.id).n}</span>
         <span>${fmt(price(l))}</span>
       </div>`).join('')}
       <div><span>Delivery</span><span>${fmt(DELIV)}</span></div>
