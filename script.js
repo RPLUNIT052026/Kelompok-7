@@ -298,6 +298,22 @@ function openOut() {
 
   $('#fo').onsubmit = e => {
     e.preventDefault();
+
+    /* Simpan pesanan agar muncul di dashboard admin (admin.html) */
+    try {
+      const orders = JSON.parse(localStorage.getItem('crumella-orders') || '[]');
+      orders.unshift({
+        id: 'CR-' + (100000 + Math.floor(Math.random() * 900000)),
+        buyer: $('#nm').value.trim(),
+        addr: $('#ad').value.trim(),
+        total: s + DELIV,
+        items: cart.map(l => ({ n: ITEMS.find(x => x.id == l.id).n, q: l.qty })),
+        status: 'Dibayar',
+        date: new Date().toISOString()
+      });
+      localStorage.setItem('crumella-orders', JSON.stringify(orders));
+    } catch (err) {}
+
     cart = [];
     save();
     upd();
