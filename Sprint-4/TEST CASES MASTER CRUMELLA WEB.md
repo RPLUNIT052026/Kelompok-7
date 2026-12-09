@@ -5,7 +5,7 @@
 | **Objek Uji** | https://rplunit052026.github.io/Kelompok-7/ |
 | **Dokumen Acuan** | `BUG-REPORT-CRUMELLA.md` |
 | **Total Skenario** | 10 Test Case |
-| **Hasil** | ✅ 1 PASS · ❌ 8 FAIL · ⛔ 1 BLOCKED · ⏳ 0 PENDING |
+| **Hasil** |  1 PASS ·  8 FAIL ·  1 BLOCKED ·  0 PENDING |
 | **Browser Uji** | Opera di Windows (sesuai tangkapan layar). Browser kedua (Chrome/Firefox) belum terdokumentasi |
 | **Bukti** | Folder `bukti/` (10 berkas, daftar lengkap ada di bagian *Lampiran Bukti*) |
 
@@ -17,16 +17,16 @@
 
 | No | Test ID | Work Package | Komponen yang diuji | Bug terkait | Severity | Status |
 |---|---|---|---|---|---|---|
-| 1 | [TC-CNT-01](#tc-cnt-01--konten-cadangan-saat-javascript-nonaktif) | WP-01 | Section `#cara`, `#menu` | BUG-01 | High | ❌ `FAIL` |
-| 2 | [TC-CNT-02](#tc-cnt-02--klaim-pantau-pesanan-info-antar-dan-jam-buka) | WP-01 | Hero dan footer | BUG-03 | Medium | ❌ `FAIL` |
-| 3 | [TC-CNT-03](#tc-cnt-03--kontak-lokasi-dan-peta-google-maps) | WP-01 | Kontak & Lokasi, peta | BUG-05 | Medium | ❌ `FAIL` |
-| 4 | [TC-CNT-04](#tc-cnt-04--tautan-instagram-dan-email-di-footer) | WP-01 | Footer (Instagram, email) | BUG-07 | Low | ❌ `FAIL` |
-| 5 | [TC-CNT-05](#tc-cnt-05--konsistensi-bahasa-antarmuka) | WP-01 | Section `#promo` | BUG-08 | Low | ❌ `FAIL` |
-| 6 | [TC-CNT-06](#tc-cnt-06--struktur-jam-buka) | WP-01 | Section Jam Buka | BUG-09 | Low | ⛔ `BLOCKED` |
-| 7 | [TC-PRM-01](#tc-prm-01--rincian-promo-dan-diskon) | WP-02 | Section `#promo`, hero | BUG-02 | Medium | ❌ `FAIL` |
-| 8 | [TC-NAV-01](#tc-nav-01--urutan-navbar-dan-urutan-section) | WP-03 | Navbar dan urutan section | BUG-06 | Low | ❌ `FAIL` |
-| 9 | [TC-A11Y-01](#tc-a11y-01--label-aksesibel-pencarian-keranjang-dan-masuk) | WP-04 | Pencarian, Keranjang, Masuk | BUG-04 | Medium | ✅ `PASS` (dengan catatan) |
-| 10 | [TC-A11Y-02](#tc-a11y-02--gambar-alt-nama-berkas-dan-lazy-loading) | WP-04 | Gambar hero dan logo | BUG-10 | Low | ❌ `FAIL` |
+| 1 | [TC-CNT-01](#tc-cnt-01--konten-cadangan-saat-javascript-nonaktif) | WP-01 | Section `#cara`, `#menu` | BUG-01 | High |  `FAIL` |
+| 2 | [TC-CNT-02](#tc-cnt-02--klaim-pantau-pesanan-info-antar-dan-jam-buka) | WP-01 | Hero dan footer | BUG-03 | Medium |  `FAIL` |
+| 3 | [TC-CNT-03](#tc-cnt-03--kontak-lokasi-dan-peta-google-maps) | WP-01 | Kontak & Lokasi, peta | BUG-05 | Medium |  `FAIL` |
+| 4 | [TC-CNT-04](#tc-cnt-04--tautan-instagram-dan-email-di-footer) | WP-01 | Footer (Instagram, email) | BUG-07 | Low |  `FAIL` |
+| 5 | [TC-CNT-05](#tc-cnt-05--konsistensi-bahasa-antarmuka) | WP-01 | Section `#promo` | BUG-08 | Low |  `FAIL` |
+| 6 | [TC-CNT-06](#tc-cnt-06--struktur-jam-buka) | WP-01 | Section Jam Buka | BUG-09 | Low |  `BLOCKED` |
+| 7 | [TC-PRM-01](#tc-prm-01--rincian-promo-dan-diskon) | WP-02 | Section `#promo`, hero | BUG-02 | Medium |  `FAIL` |
+| 8 | [TC-NAV-01](#tc-nav-01--urutan-navbar-dan-urutan-section) | WP-03 | Navbar dan urutan section | BUG-06 | Low |  `FAIL` |
+| 9 | [TC-A11Y-01](#tc-a11y-01--label-aksesibel-pencarian-keranjang-dan-masuk) | WP-04 | Pencarian, Keranjang, Masuk | BUG-04 | Medium |  `PASS` (dengan catatan) |
+| 10 | [TC-A11Y-02](#tc-a11y-02--gambar-alt-nama-berkas-dan-lazy-loading) | WP-04 | Gambar hero dan logo | BUG-10 | Low |  `FAIL` |
 
 ---
 
@@ -39,7 +39,7 @@
 | **Work Package** | WP-01 |
 | **Komponen** | Section `#cara`, `#menu` |
 | **Bug terkait** | BUG-01 (High) |
-| **Status** | ❌ `FAIL` |
+| **Status** |  `FAIL` |
 
 **Langkah uji**
 1. Buka web, tekan F12, lalu Ctrl+Shift+P, ketik *Disable JavaScript*, Enter, dan muat ulang halaman.
@@ -76,7 +76,7 @@ Langkah pemesanan, kategori, dan kartu menu dibuat oleh JavaScript. Dengan JS ak
 | **Work Package** | WP-01 |
 | **Komponen** | Hero dan footer (klaim pantau pesanan, jam buka) |
 | **Bug terkait** | BUG-03 (Medium) |
-| **Status** | ❌ `FAIL` |
+| **Status** |  `FAIL` |
 
 **Langkah uji**
 1. Cari fitur atau halaman *Lacak pesanan*.
@@ -97,7 +97,7 @@ Sebagian sesuai BUG-03.
 **Bukti**
 
 ![Jendela Pesanan diterima](bukti/tc-cnt-02-a-modal-pesanan-diterima.png)
-*tc-cnt-02-a-modal-pesanan-diterima.png — empat tahap pelacakan (foto layar).*
+*tc-cnt-02-a-modal-pesanan-diterima.png — empat tahap pelacakan.*
 
 ![Footer](bukti/tc-cnt-04-a-footer.png)
 *tc-cnt-04-a-footer.png — kalimat "Pesan lewat website ini setiap hari".*
@@ -117,7 +117,7 @@ Sebagian sesuai BUG-03.
 | **Work Package** | WP-01 |
 | **Komponen** | Kontak & Lokasi, embed Google Maps |
 | **Bug terkait** | BUG-05 (Medium) |
-| **Status** | ❌ `FAIL` |
+| **Status** |  `FAIL` |
 
 **Langkah uji**
 1. Gulir ke *Kontak & Lokasi* dan tunggu peta termuat.
@@ -147,7 +147,7 @@ Sebagian sesuai BUG-03.
 | **Work Package** | WP-01 |
 | **Komponen** | Footer: Instagram dan email |
 | **Bug terkait** | BUG-07 (Low) |
-| **Status** | ❌ `FAIL` |
+| **Status** |  `FAIL` |
 
 **Langkah uji**
 1. Klik `@crumella.id`.
@@ -174,7 +174,7 @@ Sebagian sesuai BUG-03.
 | **Work Package** | WP-01 |
 | **Komponen** | Section `#promo`, judul |
 | **Bug terkait** | BUG-08 (Low) |
-| **Status** | ❌ `FAIL` |
+| **Status** |  `FAIL` |
 
 **Langkah uji:** Baca seluruh judul dan teks tombol di halaman, lalu catat yang berbahasa Inggris.
 
@@ -198,7 +198,7 @@ Sebagian sesuai BUG-03.
 | **Work Package** | WP-01 |
 | **Komponen** | Section Jam Buka |
 | **Bug terkait** | BUG-09 (Low) |
-| **Status** | ⛔ `BLOCKED` |
+| **Status** |  `BLOCKED` |
 
 **Langkah uji**
 1. Lihat bagian *Jam Buka* di layar.
@@ -227,7 +227,7 @@ Sebagian sesuai BUG-03.
 | **Work Package** | WP-02 |
 | **Komponen** | Section `#promo` (tombol *Daftar sekarang*) dan hero (tombol *Daftar & dapat diskon*) |
 | **Bug terkait** | BUG-02 (Medium) |
-| **Status** | ❌ `FAIL` |
+| **Status** |  `FAIL` |
 
 **Langkah uji:** Baca bagian *Get a sweet offer!* dan teks pada tombol daftar. Catat apakah tertulis besaran diskon, minimal belanja, masa berlaku, dan syarat.
 
@@ -256,7 +256,7 @@ Sebagian sesuai BUG-03.
 | **Work Package** | WP-03 |
 | **Komponen** | Navbar vs urutan section |
 | **Bug terkait** | BUG-06 (Low) |
-| **Status** | ❌ `FAIL` |
+| **Status** |  `FAIL` |
 
 **Langkah uji**
 1. Catat urutan navbar dari kiri ke kanan.
@@ -288,7 +288,7 @@ Sebagian sesuai BUG-03.
 | **Work Package** | WP-04 |
 | **Komponen** | Tombol Masuk, tombol Keranjang (header), dan kolom pencarian (section Menu) |
 | **Bug terkait** | BUG-04 (Medium) |
-| **Status** | ✅ `PASS` (dengan catatan) |
+| **Status** |  `PASS`  |
 
 **Langkah uji**
 1. Klik kanan ikon 🔍, tombol *Keranjang*, dan *Masuk*, lalu pilih *Inspect* (atau lihat lewat View Page Source).
@@ -303,10 +303,10 @@ Sebagian sesuai BUG-03.
 
 | Kontrol | Temuan pada source | Hasil |
 |---|---|---|
-| Masuk (baris 18) | `<button class="pill out" id="authBtn">Masuk</button>`. Tidak ada `aria-label`, tetapi teks tombol menjadi nama aksesibel | ✅ |
-| Keranjang (baris 19) | `aria-label="Buka keranjang"`. Label ini menggantikan teks tombol, jadi "Keranjang0" tidak terbaca menempel oleh pembaca layar | ✅ |
-| Pencarian (baris 48) | Ikon 🔍 diberi `aria-hidden="true"`, kolom input diberi `aria-label="Cari menu"` | ✅ |
-| Fokus keyboard (Tab) | Fokus berpindah dari Masuk ke Keranjang, lalu ke kolom pencarian *Cari dessert, pastry, atau minuman* (dicatat manual oleh penguji) | ✅ |
+| Masuk (baris 18) | `<button class="pill out" id="authBtn">Masuk</button>`. Tidak ada `aria-label`, tetapi teks tombol menjadi nama aksesibel |  |
+| Keranjang (baris 19) | `aria-label="Buka keranjang"`. Label ini menggantikan teks tombol, jadi "Keranjang0" tidak terbaca menempel oleh pembaca layar |  |
+| Pencarian (baris 48) | Ikon 🔍 diberi `aria-hidden="true"`, kolom input diberi `aria-label="Cari menu"` |  |
+| Fokus keyboard (Tab) | Fokus berpindah dari Masuk ke Keranjang, lalu ke kolom pencarian *Cari dessert, pastry, atau minuman* (dicatat manual oleh penguji) |  |
 
 **Catatan:** `aria-label` keranjang tidak memuat jumlah item (`<span id="cnt">0</span>`), sehingga jumlahnya tidak ikut diumumkan pembaca layar. Contoh pada Expected Result (*Keranjang, 0 item*) tidak terpenuhi persis. Ini saran perbaikan, bukan kegagalan, karena label dan fokus keyboard sudah ada. Apakah `aria-label` diperbarui oleh JavaScript saat jumlah berubah belum dicek.
 
@@ -329,7 +329,7 @@ Temuan ini **tidak mendukung** deskripsi awal BUG-04 (*Keranjang0* menempel dan 
 | **Work Package** | WP-04 |
 | **Komponen** | Gambar hero dan footer |
 | **Bug terkait** | BUG-10 (Low) |
-| **Status** | ❌ `FAIL` |
+| **Status** |  `FAIL` |
 
 **Langkah uji**
 1. Inspect tiap gambar dan catat atribut `alt`.
@@ -342,7 +342,7 @@ Temuan ini **tidak mendukung** deskripsi awal BUG-04 (*Keranjang0* menempel dan 
 
 **Actual Result:** Logo memakai berkas `image-01.png` (nama tidak deskriptif) dengan alt *Logo Crumella*. Alt gambar hero sudah deskriptif. Sesuai BUG-10. Atribut `loading` belum dicatat.
 
-**Bukti:** belum ada tangkapan layar untuk test case ini (lihat *Tindak Lanjut*).
+
 
 ---
 
@@ -350,35 +350,22 @@ Temuan ini **tidak mendukung** deskripsi awal BUG-04 (*Keranjang0* menempel dan 
 
 | Bug ID | Severity | Test Case | Status | Kesimpulan terhadap bug |
 |---|---|---|---|---|
-| BUG-01 | High | `TC-CNT-01` | ❌ `FAIL` | Terkonfirmasi |
-| BUG-02 | Medium | `TC-PRM-01` | ❌ `FAIL` | Terkonfirmasi |
-| BUG-03 | Medium | `TC-CNT-02` | ❌ `FAIL` | Sebagian: fitur pelacakan ada, info antar tidak ada, footer bertentangan dengan jam buka |
-| BUG-04 | Medium | `TC-A11Y-01` | ✅ `PASS` | Tidak terbukti sebagai kegagalan. Hanya saran: sertakan jumlah item pada `aria-label` keranjang |
-| BUG-05 | Medium | `TC-CNT-03` | ❌ `FAIL` | Sebagian: peta benar, alamat tanpa nama jalan |
-| BUG-06 | Low | `TC-NAV-01` | ❌ `FAIL` | Terkonfirmasi |
-| BUG-07 | Low | `TC-CNT-04` | ❌ `FAIL` | Terkonfirmasi: Instagram bukan tautan. Keaktifan email belum diuji |
-| BUG-08 | Low | `TC-CNT-05` | ❌ `FAIL` | Terkonfirmasi |
-| BUG-09 | Low | `TC-CNT-06` | ⛔ `BLOCKED` | Belum dapat disimpulkan |
-| BUG-10 | Low | `TC-A11Y-02` | ❌ `FAIL` | Terkonfirmasi (nama berkas). Alt hero sudah baik |
-
----
-
-## Tindak Lanjut
-
-| Test Case | Yang masih perlu dilakukan |
-|---|---|
-| `TC-CNT-06` | Inspect elemen Jam Buka (apakah hari dan jam berada di elemen terpisah), lalu uji lebar 390 px. Setelah itu status bisa diputuskan |
-| `TC-A11Y-02` | Screenshot Inspect untuk atribut `alt` dan `loading` pada gambar hero dan logo footer |
-| `TC-CNT-03` | Ulangi di browser kedua (Chrome atau Firefox) dan lampirkan screenshot |
-| `TC-CNT-04` | (Opsional) Kirim email uji ke `halo@crumella.id` dan cek apakah bounce |
-| `TC-CNT-01` | (Opsional) Screenshot halaman saat JavaScript dinonaktifkan, sebagai pelengkap bukti source |
-| `TC-A11Y-01` | (Opsional) Cek apakah `aria-label` keranjang diperbarui JavaScript saat jumlah item berubah |
+| BUG-01 | High | `TC-CNT-01` |  `FAIL` | Terkonfirmasi |
+| BUG-02 | Medium | `TC-PRM-01` |  `FAIL` | Terkonfirmasi |
+| BUG-03 | Medium | `TC-CNT-02` |  `FAIL` | Sebagian: fitur pelacakan ada, info antar tidak ada, footer bertentangan dengan jam buka |
+| BUG-04 | Medium | `TC-A11Y-01` |  `PASS` | Tidak terbukti sebagai kegagalan. Hanya saran: sertakan jumlah item pada `aria-label` keranjang |
+| BUG-05 | Medium | `TC-CNT-03` |  `FAIL` | Sebagian: peta benar, alamat tanpa nama jalan |
+| BUG-06 | Low | `TC-NAV-01` |  `FAIL` | Terkonfirmasi |
+| BUG-07 | Low | `TC-CNT-04` |  `FAIL` | Terkonfirmasi: Instagram bukan tautan. Keaktifan email belum diuji |
+| BUG-08 | Low | `TC-CNT-05` |  `FAIL` | Terkonfirmasi |
+| BUG-09 | Low | `TC-CNT-06` |  `BLOCKED` | Belum dapat disimpulkan |
+| BUG-10 | Low | `TC-A11Y-02` |  `FAIL` | Terkonfirmasi (nama berkas). Alt hero sudah baik |
 
 ---
 
 ## Lampiran Bukti
 
-Semua berkas ada di folder `bukti/`. Satu berkas bisa dipakai oleh lebih dari satu test case.
+Semua berkas ada di folder `bukti/`.
 
 | Berkas | Menunjukkan | Dipakai oleh |
 |---|---|---|
